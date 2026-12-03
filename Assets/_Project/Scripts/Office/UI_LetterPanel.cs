@@ -12,36 +12,36 @@ public class UI_LetterPanel : MonoBehaviour
     [SerializeField] private int letterNumber; // 편지 숫자
 
     public void OpenLetter()
-{
-    if (SaveManager.Instance != null)
     {
-        switch (letterNumber)
+        if (SaveManager.Instance != null)
         {
-            case 1:
-                SaveManager.Instance.Data.hasOpenedLetter1 = true;
-                break;
+            switch (letterNumber)
+            {
+                case 1:
+                    SaveManager.Instance.Data.hasOpenedLetter1 = true;
+                    break;  
 
-            case 2:
-                SaveManager.Instance.Data.hasOpenedLetter2 = true;
-                break;
-            case 3:
-                SaveManager.Instance.Data.hasOpenedLetter3 = true;
-                break;
-            case 4:
-                SaveManager.Instance.Data.hasOpenedLetter4 = true;
-                break;
-            case 5:
-                SaveManager.Instance.Data.hasOpenedLetter5 = true;
-                break;
-            case 6:
-                SaveManager.Instance.Data.hasOpenedLetter6 = true;
-                break;
+                case 2:
+                    SaveManager.Instance.Data.hasOpenedLetter2 = true;
+                    break;
+                case 3:
+                    SaveManager.Instance.Data.hasOpenedLetter3 = true;
+                    break;
+                case 4:
+                    SaveManager.Instance.Data.hasOpenedLetter4 = true;
+                    break;
+                case 5:
+                    SaveManager.Instance.Data.hasOpenedLetter5 = true;
+                    break;
+                case 6:
+                    SaveManager.Instance.Data.hasOpenedLetter6 = true;
+                    break;
             
+            }
         }
-    }
 
-    Display();
-}
+        Display();
+    }
 
     public void CloseLetter()
     {
