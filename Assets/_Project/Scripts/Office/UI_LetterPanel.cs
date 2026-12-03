@@ -36,6 +36,9 @@ public class UI_LetterPanel : MonoBehaviour
                 case 6:
                     SaveManager.Instance.Data.hasOpenedLetter6 = true;
                     break;
+                default:
+                    Debug.LogWarning($"[UI_LetterPanel] 잘못된 편지 번호입니다: {letterNumber}");
+                    break;
             
             }
         }

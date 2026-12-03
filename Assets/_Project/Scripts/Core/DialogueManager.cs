@@ -144,7 +144,7 @@ public class DialogueManager : MonoBehaviour
         if (viewer == null || currentIndex >= activeDialogueGroup.Count) return;
 
         var line = activeDialogueGroup[currentIndex];
-        viewer.ShowText(line.Speaker, line.Text);
+        viewer.ShowText(line.Speaker, line.Text, line.Portrait);
     }
 
     private void HandlePlayerInput()
