@@ -9,12 +9,39 @@ public class UI_LetterPanel : MonoBehaviour
     [SerializeField] private LetterSO letterData; // 편지 데이터 가져오기
     [SerializeField] private Canvas letterCanvas; // 편지 캔버스
     [SerializeField] private TextMeshProUGUI content; // 편지 캔버스 속 텍스트 
+    [SerializeField] private int letterNumber; // 편지 숫자
 
-    public void OpenLetter() // 편지 열람했을 시 (InteractableObject 연결)
+    public void OpenLetter()
+{
+    if (SaveManager.Instance != null)
     {
-        Display();
-        letterData.setLetterOpen(true); // 오픈 여부 변경
+        switch (letterNumber)
+        {
+            case 1:
+                SaveManager.Instance.Data.hasOpenedLetter1 = true;
+                break;
+
+            case 2:
+                SaveManager.Instance.Data.hasOpenedLetter2 = true;
+                break;
+            case 3:
+                SaveManager.Instance.Data.hasOpenedLetter3 = true;
+                break;
+            case 4:
+                SaveManager.Instance.Data.hasOpenedLetter4 = true;
+                break;
+            case 5:
+                SaveManager.Instance.Data.hasOpenedLetter5 = true;
+                break;
+            case 6:
+                SaveManager.Instance.Data.hasOpenedLetter6 = true;
+                break;
+            
+        }
     }
+
+    Display();
+}
 
     public void CloseLetter()
     {

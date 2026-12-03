@@ -9,15 +9,33 @@ public class Scene1DialogueController : MonoBehaviour
         DialogueManager.Instance.LoadDialogueDatabase(sceneDialogueCSV);
     }
 
+
+    // 퍼즐 오픈 없이 지나갈 때
+    public void Unopened()
+    {
+        if (DialogueManager.Instance == null) return;
+
+        DialogueManager.Instance.StartDialogueGroup(
+            "Unopened",
+            () =>
+            {
+                Debug.Log("[Scene1] 편지 미오픈 대사 종료");
+            }
+        );
+    }
+
     // 편지 열람 후
     public void LetterDialogue()
     {
-        if (DialogueManager.Instance == null) return;
+        if (DialogueManager.Instance == null ||
+        SaveManager.Instance == null ||
+        SaveManager.Instance.Data.hasShownLetter1Dialogue) return;
 
         DialogueManager.Instance.StartDialogueGroup(
             "FirstLetterOpen",
             () =>
             {
+                SaveManager.Instance.Data.hasShownLetter1Dialogue = true;
                 Debug.Log("[Scene1] 편지 대사 종료");
             }
         );
@@ -26,12 +44,16 @@ public class Scene1DialogueController : MonoBehaviour
     // 모니터 열람 후
     public void MonitorDialogue()
     {
-        if (DialogueManager.Instance == null) return;
+        if (DialogueManager.Instance == null ||
+        SaveManager.Instance == null ||
+         !SaveManager.Instance.Data.hasOpenedMoniter ||
+         SaveManager.Instance.Data.hasShownMoniterDialogue) return;
 
         DialogueManager.Instance.StartDialogueGroup(
             "MoniterOpen",
             () =>
             {
+                SaveManager.Instance.Data.hasShownMoniterDialogue = true;
                 Debug.Log("[Scene1] 모니터 대사 종료");
             }
         );
