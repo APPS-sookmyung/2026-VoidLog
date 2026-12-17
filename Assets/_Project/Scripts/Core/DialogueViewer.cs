@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using TMPro;
+using UnityEngine.UI;
 
 public class DialogueViewer : MonoBehaviour
 {
@@ -8,6 +9,11 @@ public class DialogueViewer : MonoBehaviour
     [SerializeField] private GameObject dialoguePanel;
     [SerializeField] private TextMeshProUGUI speakerText;
     [SerializeField] private TextMeshProUGUI dialogueText;
+
+    [Header("캐릭터 이미지")]
+    [SerializeField] private Image portraitImage;
+    // 잘라둔 Sprite 전부 넣기
+    [SerializeField] private Sprite[] portraits;
 
     [Header("연출 설정")]
     [SerializeField] private float typingSpeed = 0.04f;
@@ -24,6 +30,9 @@ public class DialogueViewer : MonoBehaviour
 
         if (dialoguePanel != null)
             dialoguePanel.SetActive(false);
+
+        if (portraitImage != null)
+            portraitImage.gameObject.SetActive(false);
     }
 
     private void EnsurePlayerReference()
@@ -48,11 +57,13 @@ public class DialogueViewer : MonoBehaviour
         // 대사창이 닫히면 이동 허용
         PlayerMovement.Instance?.setCanMove(true);
     }
-    public void ShowText(string speaker, string sentence)
+    public void ShowText(string speaker, string sentence, string portraitName)
     {
         if (speakerText != null)
             speakerText.text = speaker;
 
+        SetPortrait(portraitName);
+        
         fullSentence = sentence;
 
         if (typingCoroutine != null)
@@ -61,6 +72,39 @@ public class DialogueViewer : MonoBehaviour
         typingCoroutine = StartCoroutine(TypeSentenceCoroutine(sentence));
     }
 
+    // CSV의 Portrait 이름에 맞는 Sprite 찾기
+    private void SetPortrait(string portraitName)
+    {
+        if (portraitImage == null)
+            return;
+
+        // Portrait가 비어 있으면 이미지 숨김
+        if (string.IsNullOrEmpty(portraitName))
+        {
+            portraitImage.gameObject.SetActive(false);
+            return;
+        }
+
+        foreach (Sprite portrait in portraits)
+        {
+            if (portrait == null)
+                continue;
+
+            if (portrait.name == portraitName)
+            {
+                portraitImage.sprite = portrait;
+                portraitImage.gameObject.SetActive(true);
+                return;
+            }
+        }
+
+        // 해당 이름의 이미지가 없으면 숨김
+        portraitImage.gameObject.SetActive(false);
+
+        Debug.LogWarning(
+            $"[DialogueViewer] Portrait '{portraitName}'을 찾을 수 없습니다."
+        );
+    }
     private IEnumerator TypeSentenceCoroutine(string sentence)
     {
         IsTyping = true;

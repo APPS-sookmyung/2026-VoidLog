@@ -5,5 +5,5 @@ FirstLetterOpen,1,Player,모니터라면 작업실에 있는 걸 말하는 건�
 MoniterOpen,1,Player,첫 번째 열쇠라는 게 뭘까?,Confused,,
 MoniterOpen,2,Player,… 그나저나 통제실로 가야할 것 같아.,Neutral,,
 MoniterOpen,3,Player,지도는 복도 게시판에서 본 기억이 있어.,Neutral,,
-MapLocked,1,Player,지도를 열람하고 넘어가야겠다.,,,
-Unopened,1,SYSTEM,주변을 조사하세요.,,,
+MapLocked,1,Player,지도를 열람하고 넘어가야겠다.,System,,
+Unopened,1,SYSTEM,주변을 조사하세요.,System,,
