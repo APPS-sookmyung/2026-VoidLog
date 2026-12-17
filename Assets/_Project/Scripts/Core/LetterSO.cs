@@ -19,15 +19,5 @@ public class LetterSO : ScriptableObject
     {
         return letterContent;
     }
-    public bool getLetterOpen() // 편지 오픈 여부 반환
-    {
-        return letterOpen;
-    }
-    public void setLetterOpen(bool state) // 편지 오픈 여부 변경
-    {
-        letterOpen = state;
-    }
-
-
 
 }

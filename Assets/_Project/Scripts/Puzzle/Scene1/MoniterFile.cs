@@ -44,19 +44,17 @@ public class MoniterFile : MonoBehaviour
         // 파일 클릭 -> 파일 내용 보임 , 파일 밖에 클릭 -> 파일 내용 꺼짐
         fileContent.gameObject.SetActive(isShowFileContent);   
     }
-    public void CloseMonitor() // X버튼 클릭시 창 내리기
-    {
-    }
+  
     
     public void trueFileClick() // 금기사항 파일 클릭시
     {
+        SaveManager.Instance.Data.hasOpenedMoniter=true;
         isShowFileContent = true;
         fileContentText.text = tabooFileText;
         OpenMonitor();
     }
 
        public void falseFileClick()  // 손상파일 클릭시
-
     {
         isShowFileContent = true;
         fileContentText.text = corruptedFileText;
