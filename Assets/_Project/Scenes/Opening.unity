@@ -361,7 +361,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!114 &313622979
 MonoBehaviour:
@@ -420,179 +420,12 @@ MonoBehaviour:
             m_StringArgument: Start
             m_BoolArgument: 0
           m_CallState: 2
-  - stepName: System_Dialogue
-    duration: 7
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -1403329924810827876, guid: 65b536cbd411c9f4d83e044fe6f0a565, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-        - m_Target: {fileID: 541021524}
-          m_TargetAssemblyTypeName: OpeningDialogueController, Assembly-CSharp
-          m_MethodName: PlayGroup
-          m_Mode: 5
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: Inform
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: Monologue_Dialogue
-    duration: 5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -7569615284833727976, guid: c5ef6bfc0e9719b4d8d2f53702970c8c, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: Find
-            m_BoolArgument: 0
-          m_CallState: 2
-        - m_Target: {fileID: 541021524}
-          m_TargetAssemblyTypeName: OpeningDialogueController, Assembly-CSharp
-          m_MethodName: PlayGroup
-          m_Mode: 5
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: Find
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: EnterFade
+  - stepName: vdief-jrgej
     duration: 10
     onStepStart:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 542561658}
-          m_TargetAssemblyTypeName: VoidLog.UI.FadeController, Assembly-CSharp
-          m_MethodName: FadeInEvent
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 2
-    duration: 1.5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 0}
-          m_TargetAssemblyTypeName: VoidLog.UI.TypewriterText, Assembly-CSharp
-          m_MethodName: Clear
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-        - m_Target: {fileID: 542561658}
-          m_TargetAssemblyTypeName: VoidLog.UI.FadeController, Assembly-CSharp
-          m_MethodName: FadeInEvent
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -6776651078433459295, guid: f91a033b4c5e19d4c8e7162570e6a876, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 3
-    duration: 2
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -4354248775225258120, guid: 2e536ffa464655d43af8f0786363d24e, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 4-1
-    duration: 1
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -1472079123896422100, guid: 5522ea5a6af58184ea1b9f566cb4cf07, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 4-2
-    duration: 1
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 221707375465841917, guid: 1de48e2193dc0e941a76ab76c2409015, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 6
-    duration: 1.5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1554346999}
+        - m_Target: {fileID: 1444108860}
           m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
           m_MethodName: SetActive
           m_Mode: 6
@@ -601,322 +434,31 @@ MonoBehaviour:
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
-            m_StringArgument: 
+            m_StringArgument: Start
             m_BoolArgument: 0
           m_CallState: 2
-        - m_Target: {fileID: 0}
-          m_TargetAssemblyTypeName: VoidLog.UI.PopupText, Assembly-CSharp
-          m_MethodName: Clear
+        - m_Target: {fileID: 1617973406}
+          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_MethodName: SetActive
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: Start
+            m_BoolArgument: 1
+          m_CallState: 2
+        - m_Target: {fileID: 1369604039}
+          m_TargetAssemblyTypeName: UnityEngine.Video.VideoPlayer, UnityEngine
+          m_MethodName: Play
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 2520725204602466150, guid: 0bd0b046f44e0104c8d1395a7fe1fed2, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 7
-    duration: 1.5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -1186050718587702302, guid: 26ce0e0aaaa65d242b625ff2397d3689, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-        - m_Target: {fileID: 503815011}
-          m_TargetAssemblyTypeName: VoidLog.UI.VentLightFlicker, Assembly-CSharp
-          m_MethodName: StartFlicker
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 8
-    duration: 1.5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 503815011}
-          m_TargetAssemblyTypeName: VoidLog.UI.VentLightFlicker, Assembly-CSharp
-          m_MethodName: StopFlicker
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 4739799784139746704, guid: 874a1211fe2695a47ab5c86fe82d9865, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 9
-    duration: 1.5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 7155448715962876708, guid: e0f9656c7f2af0d4c8df653e39bea057, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 10
-    duration: 1
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -4559867413865078564, guid: 377fd19fa6d58a44ea38d16fe4fca626, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 11
-    duration: 1
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -4778232984324254815, guid: 40cec9df8c073d04095f4020d437b555, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 12
-    duration: 1
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 1927891622750710110, guid: a292ef2d963ebbd4bb69f2a4fc2fd1ab, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 13
-    duration: 2
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -7569615284833727976, guid: c5ef6bfc0e9719b4d8d2f53702970c8c, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 14
-    duration: 2.5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: -8561494582200352931, guid: fcf5c35907c720e4a879286e43a73739, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 15
-    duration: 1.5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 4244785763011009299, guid: 205b531c00e33844298cd59af759af77, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 16
-    duration: 1.5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 5920997052081843013, guid: e907b4550184fe34db1134c1a42e542c, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 17
-    duration: 1.5
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 7380692836314676995, guid: 4710ec5ea9c5f5a419839284827bdfde, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 18
-    duration: 2
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 7470887042803633377, guid: c5b0e876d4302af4ea0ad5ec42ded94d, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 19
-    duration: 2
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 8127540074258317617, guid: 688533103e932914d9b175496c13c3f3, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 20
-    duration: 1
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1444108864}
-          m_TargetAssemblyTypeName: VoidLog.UI.CrossfadeImage, Assembly-CSharp
-          m_MethodName: SetSprite
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 2849940459797198542, guid: 8a96b238bdb009b44a9b6503798f6dbc, type: 3}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-        - m_Target: {fileID: 320532367}
-          m_TargetAssemblyTypeName: VoidLog.UI.GlitchController, Assembly-CSharp
-          m_MethodName: TriggerGlitchEvent
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - stepName: 21-1
-    duration: 1
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 542561658}
-          m_TargetAssemblyTypeName: VoidLog.UI.FadeController, Assembly-CSharp
-          m_MethodName: FadeOutEvent
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
+            m_StringArgument: Start
             m_BoolArgument: 0
           m_CallState: 2
   onSequenceComplete:
@@ -1245,6 +787,8 @@ RectTransform:
   - {fileID: 857322702}
   - {fileID: 1157914248}
   - {fileID: 1422058589}
+  - {fileID: 1369604037}
+  - {fileID: 1617973407}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2615,6 +2159,89 @@ MonoBehaviour:
   onRevealComplete:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &1369604036
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1369604037}
+  - component: {fileID: 1369604039}
+  - component: {fileID: 1369604038}
+  m_Layer: 0
+  m_Name: Test
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 2147483647
+  m_IsActive: 1
+--- !u!4 &1369604037
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1369604036}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -100.409, y: 148.6128, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 440299580}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1369604038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1369604036}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c980cab89308477396b53d7cf8e4f852, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VoidLog.Core.ReplayVideoUrlSetter
+  relativePath: Video/Opening_Test.mp4
+  prepareOnAwake: 1
+--- !u!328 &1369604039
+VideoPlayer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1369604036}
+  m_Enabled: 1
+  m_VideoClip: {fileID: 0}
+  m_TargetCameraAlpha: 1
+  m_TargetCamera3DLayout: 0
+  m_TargetCamera: {fileID: 0}
+  m_TargetTexture: {fileID: 8400000, guid: 300913a678015ad468aa5b50b5f3430f, type: 2}
+  m_TimeReference: 0
+  m_TargetMaterialRenderer: {fileID: 0}
+  m_TargetMaterialProperty: <noninit>
+  m_RenderMode: 2
+  m_AspectRatio: 5
+  m_DataSource: 1
+  m_TimeUpdateMode: 2
+  m_PlaybackSpeed: 1
+  m_AudioOutputMode: 2
+  m_TargetAudioSources:
+  - {fileID: 0}
+  m_DirectAudioVolumes:
+  - 1
+  m_Url: Video/Opening_Test.mp4
+  m_EnabledAudioTracks: 01
+  m_DirectAudioMutes: 00
+  m_ControlledAudioTrackCount: 1
+  m_PlayOnAwake: 0
+  m_SkipOnDrop: 1
+  m_Looping: 0
+  m_WaitForFirstFrame: 1
+  m_FrameReadyEventEnabled: 0
+  m_VideoShaders: []
 --- !u!114 &1407148841 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7594214762161191231, guid: 3b049b1984f147747aea333d61dc2c7e, type: 3}
@@ -3056,6 +2683,78 @@ MonoBehaviour:
   minInterval: 3
   maxInterval: 8
   glitchDuration: 0.25
+--- !u!1 &1617973406
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1617973407}
+  - component: {fileID: 1617973409}
+  - component: {fileID: 1617973408}
+  m_Layer: 5
+  m_Name: RawImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1617973407
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1617973406}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 440299580}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 1.6608, y: 0.00048637}
+  m_SizeDelta: {x: 1911.6, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1617973408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1617973406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 8400000, guid: 300913a678015ad468aa5b50b5f3430f, type: 2}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+--- !u!222 &1617973409
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1617973406}
+  m_CullTransparentMesh: 1
 --- !u!1 &1631312988
 GameObject:
   m_ObjectHideFlags: 0
