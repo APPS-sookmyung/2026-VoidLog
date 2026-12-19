@@ -52,5 +52,22 @@ namespace VoidLog.Core
         {
             Debug.LogError($"[ReplayVideoUrlSetter] 영상 재생 오류: {message} (url: {source.url})");
         }
+
+        private bool wasPlayingBeforePause;
+
+        private void OnApplicationPause(bool paused)
+        {
+            if (videoPlayer == null) return;
+
+            if (paused)
+            {
+                wasPlayingBeforePause = videoPlayer.isPlaying;
+            }   
+            else if (wasPlayingBeforePause)
+            {
+                wasPlayingBeforePause = false;
+                videoPlayer.Play();
+            }
+        }
     }
 }
