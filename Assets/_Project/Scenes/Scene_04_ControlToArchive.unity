@@ -1271,6 +1271,7 @@ MonoBehaviour:
   letterData: {fileID: 11400000, guid: d8f86e9b1275c334ea4a0f2310654406, type: 2}
   letterCanvas: {fileID: 1428632216}
   content: {fileID: 1396921918}
+  letterNumber: 0
 --- !u!114 &540534328
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1569,6 +1570,37 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 7.27865, y: -1.10863, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &803123153
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 803123154}
+  m_Layer: 0
+  m_Name: FromControl
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &803123154
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 803123153}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.87, y: 0.15, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2909,6 +2941,8 @@ MonoBehaviour:
   dialoguePanel: {fileID: 142761111}
   speakerText: {fileID: 637906424}
   dialogueText: {fileID: 1933576857}
+  portraitImage: {fileID: 0}
+  portraits: []
   typingSpeed: 0.04
 --- !u!1 &1380411757
 GameObject:
@@ -3991,3 +4025,4 @@ SceneRoots:
   - {fileID: 1678673826}
   - {fileID: 793449707}
   - {fileID: 1148425234}
+  - {fileID: 803123154}
