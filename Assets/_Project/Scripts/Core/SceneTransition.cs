@@ -23,8 +23,11 @@ namespace VoidLog.Core
         public const float DefaultFadeOut = 1.0f;
         public const float DefaultFadeIn = 0.7f;
 
-        // 전환 중 여부 (입력 차단에 사용)
+        // 페이드아웃 ~ 씬 로드 동안 true (입력·이동 차단). 새 씬이 뜨면 페이드인 중에도 바로 입력 가능
         public static bool IsTransitioning { get; private set; }
+
+        // 페이드인이 끝날 때까지 true (중복 전환 방지용)
+        private static bool busy;
 
         // ───────── 기존 컴포넌트 방식 (Opening / Ending / Replay 씬에서 사용 중, 그대로 호환) ─────────
         [SerializeField] private string nextSceneName;
@@ -56,7 +59,7 @@ namespace VoidLog.Core
                 return;
             }
 
-            if (IsTransitioning)
+            if (busy)
             {
                 Debug.Log($"[SceneTransition] 이미 전환 중이라 '{sceneName}' 요청을 무시합니다.");
                 return;
@@ -65,6 +68,7 @@ namespace VoidLog.Core
             if (spawnPointName != null)
                 SceneTransitionData.spawnPointName = spawnPointName;
 
+            busy = true;
             IsTransitioning = true;
             Runner.StartCoroutine(Runner.Transition(sceneName, fadeOut, fadeIn, sceneFade));
         }
@@ -99,6 +103,7 @@ namespace VoidLog.Core
         {
             // 에디터에서 Domain Reload 꺼져 있어도 플레이마다 초기화
             IsTransitioning = false;
+            busy = false;
             runner = null;
         }
 
@@ -128,11 +133,13 @@ namespace VoidLog.Core
             public IEnumerator Transition(string sceneName, float fadeOut, float fadeIn, FadeController sceneFade)
             {
                 // 1. 페이드아웃
-                if (sceneFade != null)
+                if (sceneFade != null && sceneFade.isActiveAndEnabled)
                 {
                     bool done = false;
                     sceneFade.FadeOut(fadeOut, () => done = true);
-                    yield return new WaitUntil(() => done);
+                    // 씬 FadeController 설정 문제로 콜백이 안 와도 멈추지 않도록 시간 제한
+                    float limit = Time.unscaledTime + fadeOut + 1f;
+                    yield return new WaitUntil(() => done || Time.unscaledTime > limit);
                     SetAlpha(1f);
                 }
                 else
@@ -148,14 +155,16 @@ namespace VoidLog.Core
                     Debug.LogError($"[SceneTransition] '{sceneName}' 씬을 불러올 수 없습니다. Build Settings 등록 여부를 확인하세요.");
                     SetAlpha(0f);
                     IsTransitioning = false;
+                    busy = false;
                     yield break;
                 }
                 while (!op.isDone) yield return null;
                 yield return null; // 새 씬 Start() 한 프레임 대기
+                IsTransitioning = false; // 새 씬 입력 허용 (입장 대사를 페이드인 중에도 넘길 수 있게)
 
                 // 3. 페이드인
                 yield return Fade(1f, 0f, fadeIn);
-                IsTransitioning = false;
+                busy = false;
             }
 
             private IEnumerator Fade(float from, float to, float duration)

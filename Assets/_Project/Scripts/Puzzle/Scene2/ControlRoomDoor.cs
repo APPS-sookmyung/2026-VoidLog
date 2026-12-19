@@ -17,7 +17,7 @@ public class ControlRoomDoor : MonoBehaviour
     [SerializeField] private TextMeshProUGUI feedbackText;
     [SerializeField] private TextMeshProUGUI statusText;
 
-    [Header("이동할 씬 설정")]
+    [Header("이동할 씬 설정 (현재 미사용: Scene3 이동은 오른쪽 벽 SceneTransitionWall에서 처리)")]
     [SerializeField] private string nextSceneName;
 
     private string passwordInput = "";
@@ -64,8 +64,8 @@ public class ControlRoomDoor : MonoBehaviour
         }
         else
         {
+            // 이미 열린 문: 도어락만 닫음 (씬 이동은 오른쪽 벽 SceneTransitionWall에서)
             doorLockCanvas.gameObject.SetActive(false);
-            LoadNextScene();
         }
     }
 
@@ -97,7 +97,8 @@ public class ControlRoomDoor : MonoBehaviour
 
             isDialogueRunning = false;
 
-            LoadNextScene();
+            // 바로 씬 이동하지 않고 도어락만 닫음 → 플레이어가 오른쪽 벽에 닿으면 Scene3로 이동
+            doorLockCanvas.gameObject.SetActive(false);
         });
     }
 
@@ -105,8 +106,8 @@ public class ControlRoomDoor : MonoBehaviour
     {
         if (inputPassword == correctPassword)
         {
-            SaveManager.Instance.Data.hasOpenedControlRoomDoor = true;
-            SaveManager.Instance.SaveGame("FromControl");
+            // 클리어 여부 저장 (Scene2 오른쪽 벽 통과 조건)
+            SaveManager.Instance.SetSceneCleared(2, "FromControl");
 
             feedbackText.color = Color.white;
             feedbackText.text = "인증이 완료되었습니다.";

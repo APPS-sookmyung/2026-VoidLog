@@ -135,6 +135,7 @@ public class SaveManager : MonoBehaviour
     {
         switch (sceneNumber)
         {
+            case 2: return Data.hasOpenedControlRoomDoor; // 통제실 도어락
             case 3: return Data.isScene3Cleared;
             case 4: return Data.isScene4Cleared;
             case 5: return Data.isScene5Cleared;
@@ -150,6 +151,7 @@ public class SaveManager : MonoBehaviour
     {
         switch (sceneNumber)
         {
+            case 2: Data.hasOpenedControlRoomDoor = true; break;
             case 3: Data.isScene3Cleared = true; break;
             case 4: Data.isScene4Cleared = true; break;
             case 5: Data.isScene5Cleared = true; break;

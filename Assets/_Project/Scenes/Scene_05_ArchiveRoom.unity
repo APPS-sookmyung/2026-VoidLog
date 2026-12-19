@@ -2496,6 +2496,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SceneTransitionWall
   nextSceneName: Scene_04__ControlToArchive
   spawnPointName: Spawn_s4_DoorLock
+  requiredClearedScene: 0
 --- !u!1 &625347612
 GameObject:
   m_ObjectHideFlags: 0
@@ -5355,7 +5356,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -5444,6 +5445,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SceneTransitionWall
   nextSceneName: Scene_06_Hangar
   spawnPointName: FromArchive
+  requiredClearedScene: 5
 --- !u!1 &1762651543
 GameObject:
   m_ObjectHideFlags: 0
