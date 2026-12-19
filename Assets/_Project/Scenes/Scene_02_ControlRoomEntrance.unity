@@ -4814,6 +4814,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SceneTransitionWall
   nextSceneName: Scene_03_Control
   spawnPointName: FromControlEntrance
+  requiredClearedScene: 2
 --- !u!1 &1476153383
 GameObject:
   m_ObjectHideFlags: 0

@@ -40,7 +40,7 @@ public class DialogueManager : MonoBehaviour
         // 대사 진행 중이 아니거나, 첫 프레임 입력 방지 상태면 무시
         if (!isDialogueRunning || !canSkipThisFrame) return;
 
-        if (Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.Space))
+        if (GameInput.NextDialogueDown)
         {
             HandlePlayerInput();
         }

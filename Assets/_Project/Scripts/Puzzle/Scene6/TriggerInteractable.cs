@@ -19,7 +19,7 @@ public class TriggerInteractable : MonoBehaviour
 
     void Update()
     {
-        if (!isClick || !Input.GetKeyDown(KeyCode.E)) return;
+        if (!isClick || !GameInput.InteractDown) return;
 
         // 대사 출력 중이면 상호작용 금지 (InteractableObject와 동일)
         if (DialogueManager.Instance != null && DialogueManager.Instance.getIsDialogueRunning())

@@ -285,7 +285,7 @@ public class SudokuManager : MonoBehaviour
     IEnumerator RestartSceneAfterDelay()
     {
         yield return new WaitForSeconds(loadDelayTime);
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        VoidLog.Core.SceneTransition.Reload();
     }
 
     public void CheckAnswer()

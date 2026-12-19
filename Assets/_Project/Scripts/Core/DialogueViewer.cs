@@ -46,14 +46,23 @@ public class DialogueViewer : MonoBehaviour
     // 대사창 열릴 때
      public void OpenPanel()
     {
-        if (dialoguePanel != null) dialoguePanel.SetActive(true);
+        if (dialoguePanel != null)
+        {
+            dialoguePanel.SetActive(true);
+            GameInput.RegisterDialogueUI(dialoguePanel.transform); // 대사창 위 클릭도 '다음 대사'로 처리
+        }
+        GameInput.ClearUISelection(); // 선택된 버튼이 Space에 눌리는 문제 방지
         // 대사창이 열리면 이동 차단
         PlayerMovement.Instance?.setCanMove(false);
     }
 
     public void ClosePanel()
     {
-        if (dialoguePanel != null) dialoguePanel.SetActive(false);
+        if (dialoguePanel != null)
+        {
+            dialoguePanel.SetActive(false);
+            GameInput.UnregisterDialogueUI(dialoguePanel.transform);
+        }
         // 대사창이 닫히면 이동 허용
         PlayerMovement.Instance?.setCanMove(true);
     }

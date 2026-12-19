@@ -5,7 +5,7 @@ public class SceneLoader : MonoBehaviour
 {
     public void LoadScene(string sceneName)
     {
-        SceneManager.LoadScene(sceneName);
+        VoidLog.Core.SceneTransition.Load(sceneName);
     }
 
     // [처음부터] 버튼용

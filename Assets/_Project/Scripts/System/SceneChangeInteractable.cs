@@ -25,7 +25,7 @@ public class SceneChangeInteractable : MonoBehaviour
     private void Update()
     {
         // 플레이어가 콜라이더 안에 있고 E키를 눌렀을 때
-        if (isPlayerNearby && Input.GetKeyDown(KeyCode.E))
+        if (isPlayerNearby && GameInput.InteractDown)
         {
             LoadNextScene();
         }
@@ -36,7 +36,7 @@ public class SceneChangeInteractable : MonoBehaviour
     {
         if (!string.IsNullOrEmpty(nextSceneName))
         {
-            SceneManager.LoadScene(nextSceneName);
+            VoidLog.Core.SceneTransition.Load(nextSceneName);
         }
         else
         {
