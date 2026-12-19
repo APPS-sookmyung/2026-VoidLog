@@ -91,6 +91,6 @@ public class PauseMenuManager : MonoBehaviour
         pausePanel.SetActive(false);
         
         Time.timeScale = 1f;
-        SceneManager.LoadScene("Home");
+        VoidLog.Core.SceneTransition.Load("Home");
     }
 }

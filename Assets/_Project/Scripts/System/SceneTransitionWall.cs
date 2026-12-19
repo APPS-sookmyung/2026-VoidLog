@@ -20,7 +20,7 @@ public class SceneTransitionWall : MonoBehaviour
 
     public void LoadNextScene()
     {
-        SceneTransitionData.spawnPointName = spawnPointName;
-        SceneManager.LoadScene(nextSceneName);
+        // 스폰 위치는 SceneTransition.Load에서 설정
+        VoidLog.Core.SceneTransition.Load(nextSceneName, spawnPointName);
     }
 }

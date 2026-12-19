@@ -38,7 +38,7 @@ public class InteractableObject : MonoBehaviour
     void Update()
     {
         // E 키 입력 처리
-        if (Input.GetKeyDown(KeyCode.E) && isClick)
+        if (GameInput.InteractDown && isClick)
         {
             // 대사 출력 중이면 E 상호작용 금지
             if (DialogueManager.Instance != null && DialogueManager.Instance.getIsDialogueRunning())

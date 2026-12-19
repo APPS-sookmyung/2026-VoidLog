@@ -26,7 +26,7 @@ public class MazeItemPickup : MonoBehaviour
 
     private void Update()
     {
-        if (isPlayerNear && Input.GetKeyDown(KeyCode.F))
+        if (isPlayerNear && GameInput.InteractDown)
         {
             MazeItemManager.Instance.CollectItem(itemId);
             if (interactPrompt != null) interactPrompt.SetActive(false);

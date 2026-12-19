@@ -48,7 +48,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        if (!CanMove) // 이동 불가 상태면 백터 값을 0으로 설정
+        if (!CanMove || VoidLog.Core.SceneTransition.IsTransitioning) // 이동 불가(씬 전환 중 포함) 상태면 백터 값을 0으로 설정
         {
             moveInput = Vector2.zero;
             animator.SetBool("isMoving", false);

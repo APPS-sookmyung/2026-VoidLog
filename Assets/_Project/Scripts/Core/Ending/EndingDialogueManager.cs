@@ -38,7 +38,7 @@ public class EndingDialogueManager : MonoBehaviour
     {
         if (isDialogueRunning && viewer != null && viewer.IsTyping)
         {
-            if (Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.Space))
+            if (GameInput.NextDialogueDown)
             {
                 viewer.SkipTyping();
             }

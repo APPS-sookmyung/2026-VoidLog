@@ -101,7 +101,7 @@ public class SaveManager : MonoBehaviour
 
         SceneTransitionData.spawnPointName = Data.spawnPointName;
 
-        SceneManager.LoadScene(Data.sceneName);
+        VoidLog.Core.SceneTransition.Load(Data.sceneName);
     }
 
 
@@ -118,7 +118,7 @@ public class SaveManager : MonoBehaviour
 
         SceneTransitionData.spawnPointName = "";
 
-        SceneManager.LoadScene("Opening");
+        VoidLog.Core.SceneTransition.Load("Opening");
     }
 
     public void ResetData()

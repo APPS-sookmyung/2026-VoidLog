@@ -156,7 +156,7 @@ public class ControlRoomDoor : MonoBehaviour
     {
         if (!string.IsNullOrEmpty(nextSceneName))
         {
-            SceneManager.LoadScene(nextSceneName);
+            VoidLog.Core.SceneTransition.Load(nextSceneName);
         }
     }
 

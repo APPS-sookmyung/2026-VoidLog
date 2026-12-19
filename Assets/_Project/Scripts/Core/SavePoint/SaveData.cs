@@ -27,6 +27,7 @@ public class SaveData
     public bool isScene3Cleared = false; // 중앙 통제실 레버 퍼즐
     public bool hasOpenedLetter3 = false; // 세 번째 편지 오픈 여부 
     public bool isScene4Cleared = false; // 스도쿠
+    public bool isScene4LetterRead = false; // Scene4 편지 읽음 여부 (도어락 표시)
     public bool hasOpenedLetter4 = false; // 네 번째 편지 오픈 여부 
     public bool isScene5Cleared = false; // 기록실 비밀번호
     public bool hasOpenedLetter5 = false; // 다섯 번째 편지 오픈 여부 
