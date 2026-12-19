@@ -118,7 +118,8 @@ public class EndingDialogueManager : MonoBehaviour
             yield return null;
         }
 
-        yield return new WaitForSeconds(readDelayPerLine);
+        // 일정 시간 뒤 자동으로 넘어가고, Space/좌클릭이면 바로 닫힘
+        yield return GameInput.WaitForNextOrTimeout(readDelayPerLine);
 
         viewer.ClosePanel();
         isDialogueRunning = false;
