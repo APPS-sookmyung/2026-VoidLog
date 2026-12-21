@@ -67,7 +67,7 @@ public class MazeGameManager : MonoBehaviour
 
         if (!string.IsNullOrEmpty(nextSceneName))
         {
-            SceneManager.LoadScene(nextSceneName);
+            VoidLog.Core.SceneTransition.Load(nextSceneName);
         }
         else
         {
@@ -79,6 +79,6 @@ public class MazeGameManager : MonoBehaviour
     IEnumerator RestartSceneAfterDelay()
     {
         yield return new WaitForSeconds(loadDelayTime);
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        VoidLog.Core.SceneTransition.Reload();
     }
 }

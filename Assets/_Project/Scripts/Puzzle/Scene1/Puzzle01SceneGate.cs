@@ -41,7 +41,7 @@ public class Puzzle01SceneGate : MonoBehaviour
     {
         if (!string.IsNullOrEmpty(nextSceneName))
         {
-            SceneManager.LoadScene(nextSceneName);
+            VoidLog.Core.SceneTransition.Load(nextSceneName);
         }
         else
         {

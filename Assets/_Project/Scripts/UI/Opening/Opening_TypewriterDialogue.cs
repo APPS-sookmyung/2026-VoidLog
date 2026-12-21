@@ -50,7 +50,7 @@ namespace VoidLog.UI
         private void Update()
         {
             if (!IsActive || !useMouseClick) return;
-            if (!Input.GetMouseButtonDown(0)) return;
+            if (!GameInput.NextDialogueDown) return; // Space 또는 좌클릭
 
             HandleClick();
         }

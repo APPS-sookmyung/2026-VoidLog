@@ -18,7 +18,7 @@ public class OpeningSkipController : MonoBehaviour
     // 버튼의 On Click()에서 연결
     public void OnClickSkip()
     {
-        SceneManager.LoadScene(nextSceneName);
+        VoidLog.Core.SceneTransition.Load(nextSceneName);
     }
 
     // OpeningStepManager의 onSequenceComplete에서 연결 
@@ -27,7 +27,7 @@ public class OpeningSkipController : MonoBehaviour
         PlayerPrefs.SetInt(SeenKey, 1);
         PlayerPrefs.Save();
 
-        SceneManager.LoadScene(nextSceneName);
+        VoidLog.Core.SceneTransition.Load(nextSceneName);
     }
 
     // 테스트/디버그용

@@ -33,6 +33,6 @@ public class GoHomeButton : MonoBehaviour
 
     private void LoadHomeScene()
     {
-        SceneManager.LoadScene(homeSceneName);
+        VoidLog.Core.SceneTransition.Load(homeSceneName);
     }
 }

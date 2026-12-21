@@ -39,7 +39,7 @@ public class OpeningDialogueManager : MonoBehaviour
 
         if (isDialogueRunning && viewer != null && viewer.IsTyping)
         {
-            if (Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.Space))
+            if (GameInput.NextDialogueDown)
             {
                 viewer.SkipTyping();
             }
@@ -130,7 +130,8 @@ public class OpeningDialogueManager : MonoBehaviour
                 yield return null;
             }
 
-            yield return new WaitForSeconds(readDelayPerLine);
+            // 일정 시간 뒤 자동으로 넘어가고, Space/좌클릭이면 바로 다음 줄
+            yield return GameInput.WaitForNextOrTimeout(readDelayPerLine);
         }
 
         viewer.ClosePanel();
