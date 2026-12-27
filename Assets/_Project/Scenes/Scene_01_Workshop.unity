@@ -10413,6 +10413,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1318338393}
   m_CullTransparentMesh: 1
+--- !u!114 &1348095980 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2674272834260074821, guid: 3b049b1984f147747aea333d61dc2c7e, type: 3}
+  m_PrefabInstance: {fileID: 880648917}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &1360063895
 GameObject:
   m_ObjectHideFlags: 0
@@ -16099,6 +16110,22 @@ MonoBehaviour:
   dialoguePanel: {fileID: 68624210}
   speakerText: {fileID: 880648919}
   dialogueText: {fileID: 1127940909}
+  portraitImage: {fileID: 1348095980}
+  portraits:
+  - {fileID: 1412312542, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: 498737593, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: -1056514193, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: 1593260035, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: 9079740275938915285, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: -7231060848426710596, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: 7560002631138650583, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: -1897910846, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: 1376786357, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: 752729482, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: 1967617366, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: 2063208133859408989, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: -1211330430, guid: 0881ec8e6741b494b8c198011c604960, type: 3}
+  - {fileID: -4030352993446478057, guid: d66dd0c3bc4a959419b958240c483cb9, type: 3}
   typingSpeed: 0.04
 --- !u!1 &2063969360
 GameObject:
