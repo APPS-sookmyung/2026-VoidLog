@@ -19,6 +19,8 @@ public class SaveData
    
     // Puzzle 2
     public bool hasOpenedControlRoomDoor = false;
+
+    public bool hasOpenedDoorlock = false; // 처음 도어락 오픈 여부
     public bool hasSolvedWallPuzzle = false; // 벽 퍼즐
 
     public bool hasOpenedLetter2 = false; // 두 번째 편지 오픈 여부 
