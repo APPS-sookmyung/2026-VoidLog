@@ -22,6 +22,10 @@ public class ToggleMatrix : MonoBehaviour
     [SerializeField] private Color offColor = Color.gray;   // 레버 OFF 색상
     [SerializeField] private Color onColor = Color.green;   // 레버 ON 색상
 
+    [Header("레버 이미지 (둘 다 연결하면 색상 대신 이미지로 ON/OFF 표시)")]
+    [SerializeField] private Sprite leverOffSprite; // 레버 OFF 이미지
+    [SerializeField] private Sprite leverOnSprite;  // 레버 ON 이미지
+
     [Header("외부 연결")]
     [SerializeField] private MainConsoleManager mainConsoleManager; // 메인 콘솔 매니저
 
@@ -154,14 +158,22 @@ public class ToggleMatrix : MonoBehaviour
         }
     }
 
-    // 레버 상태 변경에 따른 UI 색상 업데이트
+    // 레버 상태 변경에 따른 UI 이미지(없으면 색상) 업데이트
     private void UpdateUI()
     {
         for (int i = 0; i < leverStates.Length; i++)
         {
             if (leverImages[i] != null)
             {
-                leverImages[i].color = leverStates[i] ? onColor : offColor;
+                if (leverOffSprite != null && leverOnSprite != null)
+                {
+                    leverImages[i].sprite = leverStates[i] ? leverOnSprite : leverOffSprite;
+                    leverImages[i].color = Color.white;
+                }
+                else
+                {
+                    leverImages[i].color = leverStates[i] ? onColor : offColor;
+                }
             }
         }
     }
