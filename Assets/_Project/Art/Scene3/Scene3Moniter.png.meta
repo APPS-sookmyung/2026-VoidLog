@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 147ca031643edd14280106c6bf3a7a56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4493212126703424233
+    second: Scene3Moniter_0
+  - first:
+      213: 7800336402527017990
+    second: Scene3Moniter_1
+  - first:
+      213: 120837039151458464
+    second: Scene3Moniter_2
+  - first:
+      213: -3916944988533855011
+    second: Scene3Moniter_3
+  - first:
+      213: -4145112641820369550
+    second: Scene3Moniter_4
+  - first:
+      213: -972465456077730178
+    second: Scene3Moniter_5
+  - first:
+      213: -7829118696674471583
+    second: Scene3Moniter_6
+  - first:
+      213: 3385168881228311550
+    second: Scene3Moniter_7
+  - first:
+      213: -7473923241332468195
+    second: Scene3Moniter_8
+  - first:
+      213: -8396274508957205654
+    second: Scene3Moniter_9
+  - first:
+      213: -5047111804204502851
+    second: Scene3Moniter_10
+  - first:
+      213: -761403521000675365
+    second: Scene3Moniter_11
+  - first:
+      213: 2268610132289926984
+    second: Scene3Moniter_12
+  - first:
+      213: 6124078740836780905
+    second: Scene3Moniter_13
+  - first:
+      213: 2336139442121055732
+    second: Scene3Moniter_14
+  - first:
+      213: -1340254675536215018
+    second: Scene3Moniter_15
+  - first:
+      213: 5460722942394670210
+    second: Scene3Moniter_16
+  - first:
+      213: -5617394067771022064
+    second: Scene3Moniter_17
+  - first:
+      213: 6923698658537909059
+    second: Scene3Moniter_18
+  - first:
+      213: -1239766182832794993
+    second: Scene3Moniter_19
+  - first:
+      213: -8716067565875232607
+    second: Scene3Moniter_20
+  - first:
+      213: 6840370630983748525
+    second: Scene3Moniter_21
+  - first:
+      213: 3126905184996016415
+    second: Scene3Moniter_22
+  - first:
+      213: 1525101040338361824
+    second: Scene3Moniter_23
+  - first:
+      213: -3466046707661546760
+    second: Scene3Moniter_24
+  - first:
+      213: 623181061695889633
+    second: Scene3Moniter_25
+  - first:
+      213: 161066495564560567
+    second: Scene3Moniter_26
+  - first:
+      213: 5214518902145489016
+    second: Scene3Moniter_27
+  - first:
+      213: -9090262830144809928
+    second: Scene3Moniter_28
+  - first:
+      213: 3239274337784013799
+    second: Scene3Moniter_29
+  - first:
+      213: 6462874565386899893
+    second: Scene3Moniter_30
+  - first:
+      213: 9117997816324854909
+    second: Scene3Moniter_31
+  - first:
+      213: -3425884076136563904
+    second: Scene3Moniter_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Scene3Moniter_0
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 23
+        width: 1163
+        height: 811
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d6d577067e4a1c0800000000000000
+      internalID: -4493212126703424233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_1
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 633
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cdb2151ac504c60800000000000000
+      internalID: 7800336402527017990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_2
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 595
+        width: 55
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8255a95ac4da100800000000000000
+      internalID: 120837039151458464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_3
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 612
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc61b9294734a9c0800000000000000
+      internalID: -3916944988533855011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_4
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 325
+        width: 7
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dd056930a9976c0800000000000000
+      internalID: -4145112641820369550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_5
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 599
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e062ee1db1182f0800000000000000
+      internalID: -972465456077730178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_6
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 611
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161595c9602695390800000000000000
+      internalID: -7829118696674471583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_7
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 605
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbe15e79298afe20800000000000000
+      internalID: 3385168881228311550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_8
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 601
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1697d9196a474890800000000000000
+      internalID: -7473923241332468195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_9
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 569
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b30f8c1d07a7b80800000000000000
+      internalID: -8396274508957205654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_10
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 583
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0b5b80e8e05f9b0800000000000000
+      internalID: -5047111804204502851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_11
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 593
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7e5002883fe65f0800000000000000
+      internalID: -761403521000675365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_12
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 587
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8473efc45e8bb7f10800000000000000
+      internalID: 2268610132289926984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_13
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 586
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b09140b291df450800000000000000
+      internalID: 6124078740836780905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 538
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd9769f172ab6020800000000000000
+      internalID: 2336139442121055732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_15
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 336
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6148b1c3975766de0800000000000000
+      internalID: -1340254675536215018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_16
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 329
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c924e759268cb40800000000000000
+      internalID: 5460722942394670210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_17
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 472
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0152f1b8bd10b02b0800000000000000
+      internalID: -5617394067771022064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 440
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b20022f3be51060800000000000000
+      internalID: 6923698658537909059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_19
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 567
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8295bba9377bcee0800000000000000
+      internalID: -1239766182832794993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_20
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 404
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a004b18abe4a0780800000000000000
+      internalID: -8716067565875232607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_21
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 571
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab0dc7d8d0edee50800000000000000
+      internalID: 6840370630983748525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_22
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 323
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11c30ed2bff46b20800000000000000
+      internalID: 3126905184996016415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_23
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 402
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed52fbd05f3a2510800000000000000
+      internalID: 1525101040338361824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_24
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 534
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fadbee12e026efc0800000000000000
+      internalID: -3466046707661546760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_25
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 337
+        width: 75
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e06225bfdbf5a800800000000000000
+      internalID: 623181061695889633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_26
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 547
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8b755df193c3200800000000000000
+      internalID: 161066495564560567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_27
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 324
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87811f45051bd5840800000000000000
+      internalID: 5214518902145489016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_28
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 273
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83418464e16e8d180800000000000000
+      internalID: -9090262830144809928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_29
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 245
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3a7a909d634fc20800000000000000
+      internalID: 3239274337784013799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_30
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 243
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b11bc9ec2eb0b950800000000000000
+      internalID: 6462874565386899893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_31
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 89
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7494d864b2a98e70800000000000000
+      internalID: 9117997816324854909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scene3Moniter_32
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 96
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b76387590d470d0800000000000000
+      internalID: -3425884076136563904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Scene3Moniter_0: -4493212126703424233
+      Scene3Moniter_1: 7800336402527017990
+      Scene3Moniter_10: -5047111804204502851
+      Scene3Moniter_11: -761403521000675365
+      Scene3Moniter_12: 2268610132289926984
+      Scene3Moniter_13: 6124078740836780905
+      Scene3Moniter_14: 2336139442121055732
+      Scene3Moniter_15: -1340254675536215018
+      Scene3Moniter_16: 5460722942394670210
+      Scene3Moniter_17: -5617394067771022064
+      Scene3Moniter_18: 6923698658537909059
+      Scene3Moniter_19: -1239766182832794993
+      Scene3Moniter_2: 120837039151458464
+      Scene3Moniter_20: -8716067565875232607
+      Scene3Moniter_21: 6840370630983748525
+      Scene3Moniter_22: 3126905184996016415
+      Scene3Moniter_23: 1525101040338361824
+      Scene3Moniter_24: -3466046707661546760
+      Scene3Moniter_25: 623181061695889633
+      Scene3Moniter_26: 161066495564560567
+      Scene3Moniter_27: 5214518902145489016
+      Scene3Moniter_28: -9090262830144809928
+      Scene3Moniter_29: 3239274337784013799
+      Scene3Moniter_3: -3916944988533855011
+      Scene3Moniter_30: 6462874565386899893
+      Scene3Moniter_31: 9117997816324854909
+      Scene3Moniter_32: -3425884076136563904
+      Scene3Moniter_4: -4145112641820369550
+      Scene3Moniter_5: -972465456077730178
+      Scene3Moniter_6: -7829118696674471583
+      Scene3Moniter_7: 3385168881228311550
+      Scene3Moniter_8: -7473923241332468195
+      Scene3Moniter_9: -8396274508957205654
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
