@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: 5ce235d531653714081fba9bb57a3750
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1928200300737814378
+    second: Computer_0
+  - first:
+      213: -1417400593713708136
+    second: Computer_1
+  - first:
+      213: -4234159622298737130
+    second: Computer_2
+  - first:
+      213: 8648726954729752633
+    second: Computer_3
+  - first:
+      213: -8005984628153883616
+    second: Computer_4
+  - first:
+      213: -3334455670416319352
+    second: Computer_5
+  - first:
+      213: 3752207423680860611
+    second: Computer_6
+  - first:
+      213: -2128196322386198037
+    second: Computer_7
+  - first:
+      213: -8187445071196928378
+    second: Computer_8
+  - first:
+      213: -4546924752322410101
+    second: Computer_9
+  - first:
+      213: 7026199070130013610
+    second: Computer_10
+  - first:
+      213: -8950467817338105731
+    second: Computer_11
+  - first:
+      213: -6334474631638360358
+    second: Computer_12
+  - first:
+      213: -556360264089270386
+    second: Computer_13
+  - first:
+      213: -1273739156249392808
+    second: Computer_14
+  - first:
+      213: -2880793632816201289
+    second: Computer_15
+  - first:
+      213: 2839519862641554773
+    second: Computer_16
+  - first:
+      213: 6167942325191615473
+    second: Computer_17
+  - first:
+      213: 8944323102686429637
+    second: Computer_18
+  - first:
+      213: 1405064919780056870
+    second: Computer_19
+  - first:
+      213: 3875082935281864391
+    second: Computer_20
+  - first:
+      213: -2160094239358267047
+    second: Computer_21
+  - first:
+      213: 2450822265243813316
+    second: Computer_22
+  - first:
+      213: -3344513170741010457
+    second: Computer_23
+  - first:
+      213: -4765262522319349135
+    second: Computer_24
+  - first:
+      213: 2119559908630630464
+    second: Computer_25
+  - first:
+      213: 552173235785529177
+    second: Computer_26
+  - first:
+      213: -7490713462910902983
+    second: Computer_27
+  - first:
+      213: 1541874212059636584
+    second: Computer_28
+  - first:
+      213: 766684840848429286
+    second: Computer_29
+  - first:
+      213: -290256871504109169
+    second: Computer_30
+  - first:
+      213: 3090622795316297849
+    second: Computer_31
+  - first:
+      213: -1366019195994161624
+    second: Computer_32
+  - first:
+      213: -3289829303448296754
+    second: Computer_33
+  - first:
+      213: 3932892379578569912
+    second: Computer_34
+  - first:
+      213: 4603117596288598519
+    second: Computer_35
+  - first:
+      213: -7478910413863137037
+    second: Computer_36
+  - first:
+      213: 2101890224982823606
+    second: Computer_37
+  - first:
+      213: 5835060742762219148
+    second: Computer_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 254, y: 112, z: 276, w: 105}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Computer_0
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 757
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690a8b2ea08ad35e0800000000000000
+      internalID: -1928200300737814378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_1
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 813
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89344437ba1645ce0800000000000000
+      internalID: -1417400593713708136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_2
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 809
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616e49ec14e3d35c0800000000000000
+      internalID: -4234159622298737130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_3
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 789
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9384308a753760870800000000000000
+      internalID: 8648726954729752633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_4
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 781
+        width: 132
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02466a1f56705e090800000000000000
+      internalID: -8005984628153883616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_5
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 806
+        width: 76
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c5c850c32a9b1d0800000000000000
+      internalID: -3334455670416319352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_6
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 751
+        width: 174
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1d41495c4821430800000000000000
+      internalID: 3752207423680860611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_7
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 807
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1c0ef68b02772e0800000000000000
+      internalID: -2128196322386198037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_8
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 769
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686c841361a506e80800000000000000
+      internalID: -8187445071196928378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_9
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 793
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b894465470416e0c0800000000000000
+      internalID: -4546924752322410101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 126
+        width: 320
+        height: 632
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa58740f3d2128160800000000000000
+      internalID: 7026199070130013610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_11
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 780
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d701ff511fc89c380800000000000000
+      internalID: -8950467817338105731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_12
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 749
+        width: 33
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aded87e42ec6718a0800000000000000
+      internalID: -6334474631638360358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_13
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 582
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8701db99496748f0800000000000000
+      internalID: -556360264089270386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_14
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 507
+        width: 58
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859cf376cf4c25ee0800000000000000
+      internalID: -1273739156249392808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_15
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 17
+        width: 1175
+        height: 731
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b188cc347d5508d0800000000000000
+      internalID: -2880793632816201289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_16
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 104
+        width: 292
+        height: 511
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5557a694540086720800000000000000
+      internalID: 2839519862641554773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_17
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 507
+        width: 253
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3a4289ddee89550800000000000000
+      internalID: 6167942325191615473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_18
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 460
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1c1fb097e902c70800000000000000
+      internalID: 8944323102686429637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_19
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 458
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f5ad5a91bcf7310800000000000000
+      internalID: 1405064919780056870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_20
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 436
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce47a8066f07c530800000000000000
+      internalID: 3875082935281864391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_21
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 402
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951dea5ebbdc502e0800000000000000
+      internalID: -2160094239358267047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_22
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 402
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5c97f7dd1130220800000000000000
+      internalID: 2450822265243813316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_23
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 324
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efdd5fbdf6e591d0800000000000000
+      internalID: -3344513170741010457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_24
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 378
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a5cafbbf26eddb0800000000000000
+      internalID: -4765262522319349135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_25
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 266
+        width: 23
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040961ac1803a6d10800000000000000
+      internalID: 2119559908630630464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_26
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 330
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9577975e1a6b9a700800000000000000
+      internalID: 552173235785529177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_27
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 307
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d95f00bc3ab0890800000000000000
+      internalID: -7490713462910902983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_28
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 235
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863662a3d66d56510800000000000000
+      internalID: 1541874212059636584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_29
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 235
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e09279fccfc3aa00800000000000000
+      internalID: 766684840848429286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_30
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 241
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81a168c9ecc8fbf0800000000000000
+      internalID: -290256871504109169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_31
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 239
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9708d89be0914ea20800000000000000
+      internalID: 3090622795316297849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_32
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 184
+        width: 21
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e376a57ccea0de0800000000000000
+      internalID: -1366019195994161624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_33
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 217
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec22b44cdad2852d0800000000000000
+      internalID: -3289829303448296754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_34
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 223
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b41f9828c0749630800000000000000
+      internalID: 3932892379578569912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_35
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 210
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1c122c01f81ef30800000000000000
+      internalID: 4603117596288598519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_36
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 110
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0d7b28a92953890800000000000000
+      internalID: -7478910413863137037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_37
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 63
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b297f8f50a6b2d10800000000000000
+      internalID: 2101890224982823606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Computer_38
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 63
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c864b2f74dc4af050800000000000000
+      internalID: 5835060742762219148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Computer_0: -1928200300737814378
+      Computer_1: -1417400593713708136
+      Computer_10: 7026199070130013610
+      Computer_11: -8950467817338105731
+      Computer_12: -6334474631638360358
+      Computer_13: -556360264089270386
+      Computer_14: -1273739156249392808
+      Computer_15: -2880793632816201289
+      Computer_16: 2839519862641554773
+      Computer_17: 6167942325191615473
+      Computer_18: 8944323102686429637
+      Computer_19: 1405064919780056870
+      Computer_2: -4234159622298737130
+      Computer_20: 3875082935281864391
+      Computer_21: -2160094239358267047
+      Computer_22: 2450822265243813316
+      Computer_23: -3344513170741010457
+      Computer_24: -4765262522319349135
+      Computer_25: 2119559908630630464
+      Computer_26: 552173235785529177
+      Computer_27: -7490713462910902983
+      Computer_28: 1541874212059636584
+      Computer_29: 766684840848429286
+      Computer_3: 8648726954729752633
+      Computer_30: -290256871504109169
+      Computer_31: 3090622795316297849
+      Computer_32: -1366019195994161624
+      Computer_33: -3289829303448296754
+      Computer_34: 3932892379578569912
+      Computer_35: 4603117596288598519
+      Computer_36: -7478910413863137037
+      Computer_37: 2101890224982823606
+      Computer_38: 5835060742762219148
+      Computer_4: -8005984628153883616
+      Computer_5: -3334455670416319352
+      Computer_6: 3752207423680860611
+      Computer_7: -2128196322386198037
+      Computer_8: -8187445071196928378
+      Computer_9: -4546924752322410101
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

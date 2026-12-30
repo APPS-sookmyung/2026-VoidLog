@@ -87,12 +87,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 100
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2735057326762903800, guid: b4ef2c869b090504dacb5c3707e6e8a7, type: 3}
+  m_Sprite: {fileID: -5934274143276807923, guid: b4ef2c869b090504dacb5c3707e6e8a7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 2.24, y: 2.5266666}
+  m_Size: {x: 1.655, y: 1.92}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -157,8 +157,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.058089733, y: 0.011627793}
-  m_Size: {x: 1.2640457, y: 2.6278732}
+  m_Offset: {x: -0.058089733, y: -0.79}
+  m_Size: {x: 0.99, y: 0.0001}
   m_Direction: 0
 --- !u!50 &2305555563612956146
 Rigidbody2D:
