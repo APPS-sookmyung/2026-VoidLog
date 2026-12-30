@@ -8,8 +8,8 @@ using System.Collections;
 // 프로젝트 전체에서 공용으로 사용되는 범용 상호작용 스크립트
 public class InteractableObject : MonoBehaviour
 {
-    [Header("[E] 클릭 안내 문구")]
-    [Tooltip("화면 하단에 띄울 문구 (ex. [E] 클릭)")]
+    [Header("[E] 클릭 안내 이미지")]
+    [Tooltip("화면 하단에 띄울 이미지 (ex. [E] 클릭)")]
     [SerializeField] private GameObject clickText;
 
     [Header("클릭 후 뜰 이벤트")]
